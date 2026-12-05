@@ -17,7 +17,7 @@ fi
 
 base() {
     sudo pacman -Syu --needed --noconfirm \
-        git docker docker-compose docker-buildx nodejs-lts-krypton npm pnpm yarn rust \
+        git less docker docker-compose docker-buildx nodejs-lts-krypton npm pnpm yarn rust \
         jdk17-openjdk jdk21-openjdk kotlin gradle android-tools unzip \
         python python-pip python-virtualenv ruby ruby-bundler ruby-stdlib \
         cmake ninja clang llvm ffmpeg \
