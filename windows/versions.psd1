@@ -2,7 +2,6 @@
     Apps = @{
         Winget = @{
             Bitwarden = 'Bitwarden.Bitwarden'
-            IntelliJ = 'JetBrains.IntelliJIDEA'
             VCRedist = 'abbodi1406.vcredist'
             IntelDSA = 'Intel.IntelDriverAndSupportAssistant'
             WinRAR = 'RARLab.WinRAR'

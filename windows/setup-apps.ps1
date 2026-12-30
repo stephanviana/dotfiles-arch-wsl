@@ -32,7 +32,7 @@ function Test-VCRedistSet {
     return $true
 }
 
-foreach ($id in @($catalog.Desktop.Winget.VSCode, $apps.Winget.IntelliJ,
+foreach ($id in @($catalog.Desktop.Winget.VSCode,
     $apps.Winget.Bitwarden, $apps.Winget.VCRedist,
     $apps.Winget.WinRAR, $apps.Winget.SevenZip, $apps.Winget.VLC, $apps.Winget.YouTubeMusic)) {
     if ($id -eq $apps.Winget.VCRedist) {

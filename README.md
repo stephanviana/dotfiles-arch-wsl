@@ -12,7 +12,7 @@ Os scripts são executados por plataforma: PowerShell no Windows e Bash no Arch.
 | Linguagens | mise para Node.js, Go, Ruby, Kotlin, Python e uv; Rust/Cargo, JDK 17/21, Gradle e ferramentas nativas pelo Arch. |
 | Serviços Linux | Docker Engine, Compose, Buildx, Supabase CLI e AgentMemory com serviço systemd de usuário. |
 | Android | SDK e Android Studio no Linux, interface via WSLg e ADB usando o servidor USB do Windows. |
-| Windows | VS Code com extensão WSL, IntelliJ IDEA, Windows Terminal, fonte, Starship, ADB, Node.js e runtimes. Outros aplicativos e utilitários de hardware seguem o [catálogo](windows/versions.psd1). |
+| Windows | VS Code com extensão WSL, Windows Terminal, fonte, Starship, ADB, Node.js e runtimes. Outros aplicativos e utilitários de hardware seguem o [catálogo](windows/versions.psd1). |
 | Agentes | OpenCode, Codex e Antigravity CLI no Arch, com integração ao AgentMemory. |
 | Ferramentas opcionais | Compilação cruzada Windows MSVC no Arch. |
 
